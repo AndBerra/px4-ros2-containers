@@ -1,0 +1,24 @@
+services:
+  px4-agent-1_15:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        ROS_DISTRO: humble
+        PX4_MSGS_DISTRO: release/1.15
+      platforms:
+        - "linux/amd64"
+        - "linux/arm64"
+    image: andberra/px4-microagent:humble-1.15
+
+  px4-agent-1_16:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        ROS_DISTRO: humble
+        PX4_MSGS_DISTRO: release/1.16
+      platforms:
+        - "linux/amd64"
+        - "linux/arm64"
+    image: andberra/px4-microagent:humble-1.16
